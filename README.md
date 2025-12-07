@@ -6,7 +6,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 Website:
-https://stock-opal-seven.vercel.app/
+https://stock-main.vercel.app/
 
 **AlphaQuant Pro** is a modern, interactive backtesting engine for the A-Share market, built with React. 
 
